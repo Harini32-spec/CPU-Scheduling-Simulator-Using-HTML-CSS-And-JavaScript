@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPU Scheduling Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>CPU Scheduling Simulator</h1>
+        <p class="subtitle">Operating System Mini Project</p>
+
+        <h2>Enter Process Details</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Process ID</th>
+                    <th>Arrival Time</th>
+                    <th>Burst Time</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="processTable">
+            </tbody>
+        </table>
+
+        <div class="buttons">
+            <button onclick="addProcess()">Add Process</button>
+            <button onclick="clearProcesses()">Clear All</button>
+        </div>
+
+        <div class="selection">
+            <label for="algorithm">Select Algorithm:</label>
+
+            <select id="algorithm">
+                <option value="fcfs">FCFS</option>
+                <option value="sjf">SJF</option>
+            </select>
+
+            <button onclick="calculate()">Calculate</button>
+        </div>
+
+        <h2>Scheduling Results</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Process</th>
+                        <th>Arrival</th>
+                        <th>Burst</th>
+                        <th>Completion</th>
+                        <th>Turnaround</th>
+                        <th>Waiting</th>
+                    </tr>
+                </thead>
+                <tbody id="resultTable">
+                </tbody>
+            </table>
+        </div>
+
+        <div id="averages"></div>
+
+        <h2>Gantt Chart</h2>
+        <div id="ganttChart" class="gantt-chart">
+            Run the simulator to view the Gantt chart.
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

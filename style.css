@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #243b55;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #243b55;
+    margin: 25px 0 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px 8px;
+    text-align: center;
+}
+
+th {
+    background: #243b55;
+    color: white;
+}
+
+input {
+    width: 85px;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    text-align: center;
+}
+
+button, select {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button {
+    background: #243b55;
+    color: white;
+    margin: 5px;
+}
+
+button:hover {
+    background: #007bff;
+}
+
+.selection {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+select {
+    border: 1px solid #bbb;
+    background: white;
+}
+
+#averages {
+    background: #e8f4ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    line-height: 2;
+    font-weight: bold;
+}
+
+.gantt-chart {
+    display: flex;
+    align-items: stretch;
+    overflow-x: auto;
+    padding: 15px 5px;
+    min-height: 90px;
+    gap: 3px;
+}
+
+.gantt-block {
+    min-width: 75px;
+    background: #007bff;
+    color: white;
+    padding: 15px 10px;
+    text-align: center;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+
+.gantt-block span {
+    font-size: 13px;
+}
+
+.gantt-block strong {
+    font-size: 17px;
+}
+
+.time-labels {
+    display: flex;
+    gap: 3px;
+    overflow-x: auto;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.time-labels span {
+    min-width: 75px;
+    text-align: left;
+}
+
+@media (max-width: 650px) {
+    .container {
+        padding: 15px;
+    }
+
+    .table-container {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 600px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    input {
+        width: 65px;
+    }
+}
+
